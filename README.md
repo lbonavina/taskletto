@@ -22,11 +22,11 @@
 [![NativePHP](https://img.shields.io/badge/NativePHP-v2-FF750F?style=flat-square)](https://nativephp.com)
 [![License](https://img.shields.io/badge/License-MIT-4ade80?style=flat-square)](LICENSE)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=flat-square&logo=docker&logoColor=white)](docker-compose.yml)
-[![Website](https://img.shields.io/badge/Website-lbonavina.github.io/taskletto-FF750F?style=flat-square&logo=github&logoColor=white)](https://lbonavina.github.io/taskletto)
+[![Website](https://img.shields.io/badge/Website-taskletto.app-FF750F?style=flat-square&logo=github&logoColor=white)](https://taskletto.app)
 
 <br/>
 
-### [🌐 lucasbonavina.win/taskletto](https://lucasbonavina.win/taskletto)
+### [🌐 taskletto.app](https://taskletto.app)
 ### [⬇️ Download for Windows (.exe)](https://github.com/lbonavina/taskletto/releases/latest)
 
 </div>
@@ -190,6 +190,6 @@ MIT — see [`LICENSE`](LICENSE).
 
 Made with ❤️ using **Laravel**, **Tiptap** and **NativePHP**
 
-[🌐 Website](https://taskletto.lucasbonavina.win) · [⬇️ Download](https://github.com/lbonavina/taskletto/releases/latest) · [☕ Ko-fi](https://ko-fi.com/lbonavina)
+[🌐 Website](https://taskletto.app) · [⬇️ Download](https://github.com/lbonavina/taskletto/releases/latest) · [☕ Ko-fi](https://ko-fi.com/lbonavina)
 
 </div>
