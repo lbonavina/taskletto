@@ -10,7 +10,7 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lbonavina/taskletto/main/public/logo-taskletto-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lbonavina/taskletto/main/public/taskletto-logo-escuro.svg">
     <img src="https://raw.githubusercontent.com/lbonavina/taskletto/main/public/logo-taskletto.png" alt="Taskletto" width="300">
   </picture>
 
