@@ -1,3 +1,13 @@
+> ## Taskletto has grown up
+>
+> This repository holds the original desktop version of Taskletto, built for Windows.
+>
+> Taskletto is now a full product for notes, tasks and meetings, available on the web, Android and Windows. Record a meeting and the AI writes the minutes and turns the next steps into tasks.
+>
+> **Try it free at [taskletto.app](https://taskletto.app)**
+
+---
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lbonavina/taskletto/main/public/logo-taskletto-light.png">
